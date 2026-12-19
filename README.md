@@ -111,9 +111,7 @@ sample-mainframe-easytrieve-transform/
 ├── test/                             # Sample EZT test workload
 ├── documents/                        # Transformation definition source files
 │   ├── transformation_definition.md
-│   ├── bre_transformation_definition.md
-│   ├── summaries.md
-│   └── ca-easytrieve-report-generator-11-6.txt
+│   └── bre_transformation_definition.md
 ├── app.py                            # CDK app entry point
 ├── easytrieve_transform_stack.py     # CDK stack (EC2 infrastructure)
 ├── easytrieve-transform-stack.yaml   # CloudFormation template

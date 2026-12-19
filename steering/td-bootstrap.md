@@ -41,8 +41,6 @@ Expected contents:
 ```
 transformation_definition.md
 bre_transformation_definition.md
-summaries.md
-ca-easytrieve-report-generator-11-6.txt
 ```
 
 If any file is missing, stop and tell the user:
